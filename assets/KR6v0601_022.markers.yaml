@@ -466,6 +466,7 @@ markers:
   - {type: line-break, offset: 2185, content: '', id: KR6v0601_Y_022-0245a04, ed: 'Y', 'n': 0245a04}
   - {type: xml-element, offset: 2185, content: '', id: pY24p0245a0401, name: p, role: open, attrs: {'xml:id': pY24p0245a0401, style: 'text-indent:2em'}}
   - {type: punctuation, offset: 2185, content: (, id: KR6v0601_Y_022-bkkpn306}
+  - {type: voice, offset: 2185, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 2186, content: ), id: KR6v0601_Y_022-bkkpn307}
   - {type: punctuation, offset: 2186, content: 、, id: KR6v0601_Y_022-bkkpn308}
   - {type: punctuation, offset: 2189, content: ：, id: KR6v0601_Y_022-bkkpn309}
@@ -485,6 +486,7 @@ markers:
   - {type: line-break, offset: 2271, content: '', id: KR6v0601_Y_022-0245a07, ed: 'Y', 'n': 0245a07}
   - {type: xml-element, offset: 2271, content: '', id: pY24p0245a0701, name: p, role: open, attrs: {'xml:id': pY24p0245a0701, style: 'text-indent:2em'}}
   - {type: punctuation, offset: 2271, content: (, id: KR6v0601_Y_022-bkkpn320}
+  - {type: voice, offset: 2271, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 2272, content: ), id: KR6v0601_Y_022-bkkpn321}
   - {type: punctuation, offset: 2272, content: 、, id: KR6v0601_Y_022-bkkpn322}
   - {type: punctuation, offset: 2275, content: ：, id: KR6v0601_Y_022-bkkpn323}
@@ -515,6 +517,7 @@ markers:
   - {type: line-break, offset: 2413, content: '', id: KR6v0601_Y_022-0245a12, ed: 'Y', 'n': 0245a12}
   - {type: xml-element, offset: 2413, content: '', id: pY24p0245a1201, name: p, role: open, attrs: {'xml:id': pY24p0245a1201, style: 'text-indent:2em'}}
   - {type: punctuation, offset: 2413, content: (, id: KR6v0601_Y_022-bkkpn343}
+  - {type: voice, offset: 2413, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 2414, content: ), id: KR6v0601_Y_022-bkkpn344}
   - {type: punctuation, offset: 2414, content: 、, id: KR6v0601_Y_022-bkkpn345}
   - {type: punctuation, offset: 2417, content: ：, id: KR6v0601_Y_022-bkkpn346}
@@ -657,4 +660,4 @@ markers:
   - {type: xml-element, offset: 3104, content: '', id: pY24p0247a0501_end, name: p, role: close, attrs: {'xml:id': pY24p0247a0501, style: 'text-indent:2em'}}
   - {type: page-break, offset: 3104, content: '', id: KR6v0601_Y_022-0248a, 'n': 0248a, ed: 'Y', source_xml_id: Y24.0024.0248a}
   back: []
-hash: sha256:6f717bab17a0cbbe1f3f60d37094c0250e7c803410cb6200260c0805244a8e6f
+hash: sha256:fab76d93d52750e08d275734fe1e2610ef5665cfe60c5b14f65df36054cddc63
